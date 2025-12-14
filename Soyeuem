@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Gửi Bé Yêu</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body{
+  margin:0;height:100vh;overflow:hidden;
+  background:linear-gradient(120deg,#ff5f9e,#ff8fb1);
+  font-family:'Segoe UI',sans-serif;color:white;
+}
+.container{
+  position:relative;top:50%;transform:translateY(-50%);
+  padding:20px;max-width:700px;margin:auto;
+}
+h1{text-align:center;font-size:38px}
+p{font-size:18px;line-height:1.7;text-align:left}
+.heart{
+  position:fixed;bottom:-20px;font-size:24px;
+  animation:fly 6s linear forwards;
+}
+@keyframes fly{
+  from{transform:translateY(0) scale(1);opacity:1}
+  to{transform:translateY(-120vh) scale(1.8);opacity:0}
+}
+</style>
+</head>
+
+<body>
+
+<audio autoplay loop>
+<source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3">
+</audio>
+
+<div class="container">
+<h1>💖 Gửi bé yêu 💖</h1>
+
+<p>
+Hello bé yêu. Lời đầu tiên là anh muốn nói anh yêu em, và lời thứ hai là anh muốn xin lỗi em.<br><br>
+
+Anh biết tình yêu của anh không đủ để bù lại những sai sót và thiếu tinh tế anh đã làm em tổn thương. Nên thật lòng, anh xin lỗi em nhiều lắm.<br><br>
+
+Anh không muốn chúng mình cứ im lặng mãi như vậy. Anh biết anh nói đi nói lại nhiều lần có thể làm em mệt và áp lực, nhưng đó là tất cả những gì anh có thể nói ra từ lòng mình.<br><br>
+
+Anh nhận ra anh đã ích kỷ với em quá, đòi hỏi quá nhiều. Từ giờ về sau, anh sẽ không đòi hỏi những điều đó nữa, anh chỉ mong chúng mình gắn kết hơn và có nhiều thời gian chung hơn.<br><br>
+
+Anh sợ một ngày em lạnh nhạt, rồi thay đổi và rời xa anh. Nên lúc nào anh cũng muốn được cùng em làm gì đó, chỉ cần được nhìn em thôi.<br><br>
+
+Anh biết anh hay sống trong quá khứ. Lâu lâu anh vẫn đọc lại tin nhắn cũ của hai đứa, vì đó là ký ức đẹp, là lúc tụi mình vô tư và yêu nhau hết mình.<br><br>
+
+Từ ngày em đi, anh dễ khóc lắm. Anh nhớ ngày em soạn đồ chuẩn bị đi, anh ôm em và khóc mà không hiểu vì sao mình lại đau đến vậy.<br><br>
+
+Anh biết tình cảm của em đang phai nhạt dần. Anh muốn thắp lại ngọn lửa đó, chỉ mong mình có thể cùng nhau làm điều gì đó để có chung một nhịp với nhau.<br><br>
+
+Yêu xa khó lắm. Anh không thể ôm em khi em buồn, khi em giận. Vì vậy anh mới sợ, sợ mất em.<br><br>
+
+Tóm lại, anh chỉ muốn nói là anh thương em rất nhiều, và anh xin lỗi em thật nhiều.
+</p>
+</div>
+
+<script>
+function hearts(){
+  const h=document.createElement("div");
+  h.className="heart";h.innerHTML="❤️";
+  h.style.left=Math.random()*100+"vw";
+  h.style.animationDuration=(Math.random()*3+4)+"s";
+  document.body.appendChild(h);
+  setTimeout(()=>h.remove(),7000);
+}
+setInterval(hearts,300);
+</script>
+
+</body>
+</html>
